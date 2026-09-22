@@ -1,0 +1,9 @@
+{
+    "name":"aryan",
+    "age":20,
+    "gender":"male",
+    "address":{
+        "city":"shamlii",
+        "state":"UP"
+    }
+}
